@@ -1,7 +1,6 @@
-<img width="1710" height="545" alt="image" src="https://github.com/user-attachments/assets/113f3de9-b0ca-49ff-8159-1c22b1925a11" /># test
+# test
 test fomula
 ## Formula
-
 The assigned value \(X^{a}\) is determined by the most restrictive bound among total availability, capacity, and indexed minimum values:
 
 $$
